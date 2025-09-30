@@ -1,0 +1,17 @@
+graph TD
+    A[REGLAMENTO ESPECÍFICO DE ESTABLECIMIENTOS DE HOSPEDAJE TURÍSTICO] --> B(Marco Legal y Categorización);
+    A --> C(Operación y Contrato con Huéspedes);
+    A --> D(Seguridad, Responsabilidad y Sanciones);
+
+    B --> B1[Art. 3: Clasificación y Categorías de Hospedaje];
+    B --> B2[Art. 10: Requisitos para Licencia Turística (SIRETUR)];
+    B --> B3[Art. 11: Prohibición de Uso de Denominación sin Licencia];
+
+    C --> C1[Art. 15: Obligación de Registro de Huéspedes];
+    C --> C2[Art. 17: Condiciones Mínimas del Contrato de Hospedaje];
+    C --> C3[Art. 18: Horarios Mínimos de Check-in y Check-out];
+
+    D --> D1[Art. 27: Cancelación de Reserva por el Establecimiento (Doble Indemnización)];
+    D --> D2[Art. 32: Responsabilidad por Bienes de Huéspedes (Custodia)];
+    D --> D3[Art. 37: Reporte Diario de Movimiento de Huéspedes (INTERPOL, Migraciones)];
+    D --> D4[Art. 58: Escala de Sanciones (Multas Progresivas en Salarios Mínimos)];
